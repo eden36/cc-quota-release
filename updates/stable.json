@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "version": "1.1.18",
+  "version": "1.1.19",
   "prerelease": false,
-  "published_at": "2026-11-07T15:18:59.440219Z",
+  "published_at": "2026-11-18T10:10:49.777897Z",
   "changelog": "",
   "platforms": {
     "windows": {
       "channel": "github-release",
-      "url": "https://github.com/eden36/cc-quota-release/releases/download/v1.1.18/CC-Quota-v1.1.18-setup.exe",
+      "url": "https://github.com/eden36/cc-quota-release/releases/download/v1.1.19/CC-Quota-v1.1.19-setup.exe",
       "store_url": null,
-      "sha256": "40b612120c185aacdf51173526365cde776fcb5a32bb8777ab70296865ba892a",
-      "size": 10946920,
+      "sha256": "0939212f51bb2d18b933e0145c9dce81071c759eec85beb66b8f6a63c1c1bf5b",
+      "size": 11003669,
       "signature": null
     }
   }
