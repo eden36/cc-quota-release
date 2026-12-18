@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "prerelease": false,
-  "published_at": "2026-12-17T07:35:37.757720Z",
+  "published_at": "2026-12-18T03:23:04.561773Z",
   "changelog": "",
   "platforms": {
     "windows": {
       "channel": "github-release",
-      "url": "https://github.com/eden36/cc-quota-release/releases/download/v2.0.0/EdenDeck-v2.0.0-setup.exe",
+      "url": "https://github.com/eden36/cc-quota-release/releases/download/v2.0.1/EdenDeck-v2.0.1-setup.exe",
       "store_url": null,
-      "sha256": "d38c4f8fa7dc8a622e91526fcf244cc078ee38fecc4835781a08b21ab8e88736",
-      "size": 10907664,
+      "sha256": "3223e8e017addd079d61ae40df43abcd372734bb087b055ea2d9881be7951336",
+      "size": 10924183,
       "signature": null
     }
   }
